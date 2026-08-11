@@ -1,0 +1,14 @@
+Partlist exported from C:/Users/raque/OneDrive/Documentos/MASTER/BECA COLABORACIÓN/Beca Incubadora/Placa PCB/Nueva PCB/EAGLE/Nuevo Diseño mejorado PCB/FINAL/Diseño_incubadora_FINAL.1.b#1.sch at 19/04/2022 14:39
+
+Qty Value         Device        Package Parts                                                                    Description               MF    MPN          OC_FARNELL OC_NEWARK POPULARITY SPICEPREFIX
+2                 FE15-1        FE15    SV1, SV2                                                                 FEMALE HEADER                                unknown    unknown   2                     
+4   0R            R-EU_M1206    M1206   RC1, RC4, RC5, RC7                                                       RESISTOR, European symbol                                         17         R          
+1   100R          R-EU_M1206    M1206   R2                                                                       RESISTOR, European symbol                                         17         R          
+1   10k           R-EU_M1206    M1206   R3                                                                       RESISTOR, European symbol                                         17         R          
+2   1k            R-EU_M1206    M1206   RC2, RC3                                                                 RESISTOR, European symbol                                         17         R          
+3   22-27-2021-02 22-27-2021-02 6410-02 IN_CONTROL, IN_POTENCIA, OUT_HEATER                                      CONNECTOR                 MOLEX              unknown    unknown   0                     
+3   300R          R-EU_M1206    M1206   R1, RC6, RC8                                                             RESISTOR, European symbol                                         17         R          
+8   332-02        332-02        332-02  BUTTOM_B, BUTTOM_Y, DHT22_1, DHT22_2, DISPLAY_1, DISPLAY_2, LED_G, LED_R 2 Pin - 2mm Dual Row                                              7                     
+1   4v7           DIODE-SOD123  SOD123  D_ZENER                                                                  DIODE                                                             22                    
+1   IRF530        IRF530        TO220BV MOSFET_IRF530                                                            HEXFET Power MOSFET                                               2                     
+1   PC817         PC817         DIL04   OPTO                                                                     SHARP OPTO COUPLER              PC817X4J000F 9707727    97K7059   20                    
