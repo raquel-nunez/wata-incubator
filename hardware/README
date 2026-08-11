@@ -1,1 +1,19 @@
-# Hardware files
+# Hardware — Wata Incubator PCB Design Files
+
+This folder contains the PCB design files for the Wata incubator control module.
+
+## Contents
+
+- **GerberFiles/** — Manufacturing files for PCB fabrication (copper layers, silkscreen, soldermask, drill)
+- **Assembly/** — Pick and Place files for component assembly
+- **DrillFiles/** — Drill files for PCB manufacturing
+- **PCB_wata_schematic.jpg** — Full electronic schematic of the control module
+- **PCB_back.png** — PCB layout, back side
+
+## PCB Design
+
+The PCB integrates the power electronics and digital control circuitry required by both control module configurations (2.1 and 2.2). It was designed using Autodesk EAGLE software.
+
+## License
+
+All files in this folder are released under the GNU General Public License v3.0.
